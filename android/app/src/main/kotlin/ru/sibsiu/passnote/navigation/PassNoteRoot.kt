@@ -9,6 +9,8 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import ru.sibsiu.passnote.core.database.vault.VaultState
+import ru.sibsiu.passnote.core.ui.theme.LocalDemoMode
+import ru.sibsiu.passnote.feature.auth.onboarding.LocalSetupRoute
 import ru.sibsiu.passnote.feature.auth.onboarding.OnboardingRoute
 import ru.sibsiu.passnote.feature.auth.recovery.RecoveryRoute
 import ru.sibsiu.passnote.feature.auth.unlock.UnlockRoute
@@ -18,6 +20,16 @@ fun PassNoteRoot(
     vaultState: VaultState,
     onLockRequested: () -> Unit,
 ) {
+    if (LocalDemoMode.current) {
+        when (vaultState) {
+            VaultState.Loading -> Spacer(Modifier)
+            VaultState.NotCreated -> LocalSetupRoute()
+            is VaultState.Locked -> UnlockRoute(onForgotPassword = {})
+            is VaultState.Unlocked -> PassNoteApp(onLockRequested = onLockRequested)
+        }
+        return
+    }
+
     var isOnboarding by rememberSaveable { mutableStateOf(false) }
     var isRecovering by rememberSaveable { mutableStateOf(false) }
 

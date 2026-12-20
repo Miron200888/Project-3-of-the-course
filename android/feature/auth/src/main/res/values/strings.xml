@@ -44,7 +44,7 @@
     <string name="onboarding_confirm_error">Слова не совпадают с сид-фразой. Проверьте запись</string>
 
     <string name="onboarding_password_title">Придумайте мастер-пароль</string>
-    <string name="onboarding_password_text_local">Этим паролем вы будете открывать приложение. Он нигде не хранится, и восстановить его нельзя.</string>
+    <string name="onboarding_password_text_local">Пароль открывает хранилище на этом устройстве. Используйте минимум 8 символов. Если забудете пароль, восстановить доступ не получится.</string>
     <string name="onboarding_password_text_account">Этим паролем вы будете открывать приложение на этом телефоне. Если забудете его, доступ можно вернуть по сид-фразе.</string>
     <string name="onboarding_password_create">Создать хранилище</string>
 
@@ -59,7 +59,7 @@
     <string name="unlock_biometric_button">Войти по биометрии</string>
     <string name="unlock_wrong_password">Неверный мастер-пароль</string>
     <string name="unlock_forgot_password">Забыли мастер-пароль?</string>
-    <string name="unlock_no_recovery">Хранилище создано без аккаунта: забытый мастер-пароль восстановить нельзя.</string>
+    <string name="unlock_no_recovery">Записи хранятся только на этом устройстве.</string>
     <plurals name="unlock_throttled">
         <item quantity="one">Слишком много попыток. Повторите через %1$d секунду</item>
         <item quantity="few">Слишком много попыток. Повторите через %1$d секунды</item>

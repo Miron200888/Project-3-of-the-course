@@ -21,6 +21,30 @@ class OnboardingViewModelTest {
 
     private val fixture = VaultFixture()
 
+    @Test
+    fun `demo opens only a local vault even with biometrics available`() =
+        runBlocking {
+            val viewModel = newViewModel(isBiometricAvailable = true)
+            viewModel.onPasswordChange(GOOD_PASSWORD)
+            viewModel.onPasswordRepeatChange(GOOD_PASSWORD)
+            viewModel.createLocalOnly()
+
+            val state = viewModel.uiState.awaitState { it.isFinished }
+            assertEquals(VaultState.Unlocked(VaultMode.LOCAL, isBiometricEnabled = false), fixture.manager.state.value)
+            assertNull(fixture.storage.keys.seedWrap)
+            assertTrue(state.mnemonic.isEmpty())
+            assertTrue(state.password.isEmpty() && state.passwordRepeat.isEmpty())
+        }
+
+    @Test
+    fun `demo requires matching master passwords`() {
+        val viewModel = newViewModel()
+        viewModel.onPasswordChange(GOOD_PASSWORD)
+        viewModel.createLocalOnly()
+        assertEquals(PasswordError.MISMATCH, viewModel.uiState.value.passwordError)
+        assertEquals(VaultState.NotCreated, fixture.manager.state.value)
+    }
+
     private fun newViewModel(isBiometricAvailable: Boolean = false): OnboardingViewModel {
         runBlocking { fixture.manager.initialize() }
         return OnboardingViewModel(fixture.manager, PasswordStrengthEstimator()) { isBiometricAvailable }

@@ -14,7 +14,7 @@ android {
             .toInt()
 
     defaultConfig {
-        applicationId = "ru.sibsiu.passnote"
+        applicationId = "ru.sibsiu.passnote.beta"
         minSdk =
             libs.versions.minSdk
                 .get()
@@ -23,8 +23,8 @@ android {
             libs.versions.targetSdk
                 .get()
                 .toInt()
-        versionCode = 1
-        versionName = "0.1.0"
+        versionCode = 2
+        versionName = "0.1.0-beta.1"
     }
 
     buildTypes {

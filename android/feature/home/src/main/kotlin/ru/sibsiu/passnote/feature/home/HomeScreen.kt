@@ -36,6 +36,7 @@ import ru.sibsiu.passnote.core.ui.component.CounterTile
 import ru.sibsiu.passnote.core.ui.component.ItemRow
 import ru.sibsiu.passnote.core.ui.component.SearchField
 import ru.sibsiu.passnote.core.ui.component.icon
+import ru.sibsiu.passnote.core.ui.theme.LocalDemoMode
 import ru.sibsiu.passnote.core.ui.theme.PassNoteTheme
 
 @Composable
@@ -79,6 +80,14 @@ fun HomeScreen(
                 .verticalScroll(rememberScrollState())
                 .padding(horizontal = 16.dp, vertical = 16.dp),
     ) {
+        if (LocalDemoMode.current) {
+            Text(
+                text = stringResource(R.string.home_brand),
+                style = MaterialTheme.typography.headlineMedium,
+                fontWeight = FontWeight.Bold,
+                modifier = Modifier.padding(bottom = 16.dp).semantics { heading() },
+            )
+        }
         SearchField(
             value = uiState.searchQuery,
             onValueChange = onSearchQueryChange,
@@ -88,6 +97,24 @@ fun HomeScreen(
         if (uiState.isSearching) {
             Spacer(Modifier.height(16.dp))
             SearchResults(uiState.searchResults, onOpenItem, onToggleFavorite)
+            return@Column
+        }
+
+        if (LocalDemoMode.current) {
+            LocalVaultOverview(
+                count = uiState.counters.first { it.type == ItemType.LOGIN }.count,
+                onOpenVault = onOpenVault,
+                onAddItem = onAddItem,
+            )
+            if (uiState.recent.isNotEmpty()) {
+                Text(
+                    text = stringResource(R.string.home_recent),
+                    modifier = Modifier.padding(vertical = 12.dp).semantics { heading() },
+                    style = MaterialTheme.typography.titleMedium,
+                    fontWeight = FontWeight.Bold,
+                )
+                SearchResults(uiState.recent, onOpenItem, onToggleFavorite)
+            }
             return@Column
         }
 

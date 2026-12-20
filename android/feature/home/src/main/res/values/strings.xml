@@ -36,4 +36,9 @@
         <item quantity="many">Прочее</item>
         <item quantity="other">Прочее</item>
     </plurals>
+    <string name="home_brand">PassNote</string>
+    <string name="home_recent">Недавно открытые</string>
+    <string name="home_total">Записей в хранилище</string>
+    <string name="home_open">Открыть хранилище</string>
+    <string name="home_empty_hint">Добавьте первую запись, чтобы сохранить логин и пароль на этом устройстве.</string>
 </resources>

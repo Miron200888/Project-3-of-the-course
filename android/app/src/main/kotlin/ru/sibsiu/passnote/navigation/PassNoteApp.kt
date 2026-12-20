@@ -31,6 +31,7 @@ import androidx.navigation.compose.composable
 import androidx.navigation.compose.currentBackStackEntryAsState
 import androidx.navigation.compose.rememberNavController
 import androidx.navigation.navArgument
+import ru.sibsiu.passnote.core.ui.theme.LocalDemoMode
 import ru.sibsiu.passnote.feature.generator.GeneratorScreen
 import ru.sibsiu.passnote.feature.home.HomeRoute
 import ru.sibsiu.passnote.feature.settings.ProfileRoute
@@ -41,6 +42,7 @@ import ru.sibsiu.passnote.feature.vault.view.ItemViewRoute
 
 @Composable
 fun PassNoteApp(onLockRequested: () -> Unit) {
+    val demo = LocalDemoMode.current
     val navController = rememberNavController()
     val backStackEntry by navController.currentBackStackEntryAsState()
     val currentRoute = backStackEntry?.destination?.route
@@ -103,8 +105,10 @@ fun PassNoteApp(onLockRequested: () -> Unit) {
             ) {
                 ItemEditRoute(onClose = { navController.popBackStack() })
             }
-            composable(Routes.GENERATOR) {
-                GeneratorScreen(onBack = { navController.popBackStack() })
+            if (!demo) {
+                composable(Routes.GENERATOR) {
+                    GeneratorScreen(onBack = { navController.popBackStack() })
+                }
             }
         }
     }

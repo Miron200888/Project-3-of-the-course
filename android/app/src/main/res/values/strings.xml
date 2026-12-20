@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name" translatable="false">PassNote</string>
+    <string name="app_name" translatable="false">PassNote Beta</string>
     <string name="nav_home">Главная</string>
     <string name="nav_vault">Хранилище</string>
-    <string name="nav_profile">Профиль</string>
+    <string name="nav_profile">Настройки</string>
 </resources>

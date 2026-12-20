@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="profile_title">Профиль</string>
+    <string name="profile_title">Настройки</string>
     <string name="profile_appearance">Оформление</string>
     <string name="profile_theme_system">Как в системе</string>
     <string name="profile_theme_light">Светлая тема</string>
@@ -10,4 +10,5 @@
     <string name="profile_dynamic_color_unavailable">Доступно с Android 12</string>
     <string name="profile_lock">Заблокировать хранилище</string>
     <string name="profile_placeholder">Аккаунт, синхронизация и остальные настройки появятся на этапе 6</string>
+    <string name="beta_lock_hint">PassNote блокируется через минуту бездействия. Все записи хранятся на этом устройстве.</string>
 </resources>

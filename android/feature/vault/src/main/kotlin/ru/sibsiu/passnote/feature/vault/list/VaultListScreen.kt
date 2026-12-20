@@ -33,6 +33,7 @@ import ru.sibsiu.passnote.core.model.ItemSummary
 import ru.sibsiu.passnote.core.model.ItemType
 import ru.sibsiu.passnote.core.ui.component.ItemRow
 import ru.sibsiu.passnote.core.ui.component.SearchField
+import ru.sibsiu.passnote.core.ui.theme.LocalDemoMode
 import ru.sibsiu.passnote.core.ui.theme.PassNoteTheme
 import ru.sibsiu.passnote.feature.vault.R
 
@@ -79,7 +80,8 @@ fun VaultListScreen(
                         .padding(horizontal = 16.dp, vertical = 8.dp),
                 horizontalArrangement = Arrangement.spacedBy(8.dp),
             ) {
-                VaultSection.entries.forEach { section ->
+                val demo = LocalDemoMode.current
+                VaultSection.entries.filter { !demo || it.type == null }.forEach { section ->
                     FilterChip(
                         selected = uiState.section == section,
                         onClick = { onSectionSelected(section) },

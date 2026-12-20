@@ -252,9 +252,21 @@ private fun SeedConfirmStep(
 }
 
 @Composable
+fun LocalSetupRoute(viewModel: OnboardingViewModel = hiltViewModel()) {
+    val state by viewModel.uiState.collectAsStateWithLifecycle()
+    PasswordStep(
+        uiState = state,
+        onBack = null,
+        onPasswordChange = viewModel::onPasswordChange,
+        onPasswordRepeatChange = viewModel::onPasswordRepeatChange,
+        onCreate = viewModel::createLocalOnly,
+    )
+}
+
+@Composable
 private fun PasswordStep(
     uiState: OnboardingUiState,
-    onBack: () -> Unit,
+    onBack: (() -> Unit)?,
     onPasswordChange: (String) -> Unit,
     onPasswordRepeatChange: (String) -> Unit,
     onCreate: () -> Unit,

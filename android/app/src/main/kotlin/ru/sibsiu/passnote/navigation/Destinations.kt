@@ -4,7 +4,7 @@ import androidx.annotation.StringRes
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.outlined.Home
 import androidx.compose.material.icons.outlined.Lock
-import androidx.compose.material.icons.outlined.Person
+import androidx.compose.material.icons.outlined.Settings
 import androidx.compose.ui.graphics.vector.ImageVector
 import ru.sibsiu.passnote.R
 import ru.sibsiu.passnote.core.model.ItemType
@@ -37,5 +37,5 @@ enum class TopLevelDestination(
 ) {
     HOME(Routes.HOME, Icons.Outlined.Home, R.string.nav_home),
     VAULT(Routes.VAULT, Icons.Outlined.Lock, R.string.nav_vault),
-    PROFILE(Routes.PROFILE, Icons.Outlined.Person, R.string.nav_profile),
+    PROFILE(Routes.PROFILE, Icons.Outlined.Settings, R.string.nav_profile),
 }

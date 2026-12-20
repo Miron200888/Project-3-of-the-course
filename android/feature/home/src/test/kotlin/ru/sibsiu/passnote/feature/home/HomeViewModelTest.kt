@@ -23,6 +23,22 @@ class HomeViewModelTest {
 
     private val repository = FakeItemRepository()
 
+    @Test
+    fun `home shows at most three recently opened logins in order`() =
+        runTest {
+            val viewModel = collectedViewModel()
+            repeat(4) { index ->
+                val id = repository.save(VaultItem(title = index.toString(), details = ItemDetails.Login()))
+                repository.now++
+                repository.markUsed(id)
+            }
+            repository.markUsed(repository.save(VaultItem(title = "Card", details = ItemDetails.Card())))
+            val titles =
+                viewModel.uiState.value.recent
+                    .map { it.title }
+            assertEquals(listOf("3", "2", "1"), titles)
+        }
+
     private fun TestScope.collectedViewModel(): HomeViewModel {
         val viewModel = HomeViewModel(repository)
         backgroundScope.launch(UnconfinedTestDispatcher(testScheduler)) { viewModel.uiState.collect {} }

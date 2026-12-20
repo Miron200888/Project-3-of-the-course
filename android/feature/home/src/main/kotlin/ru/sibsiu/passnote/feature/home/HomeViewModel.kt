@@ -30,10 +30,12 @@ data class HomeUiState(
     val searchQuery: String = "",
     val counters: List<CategoryCounter> = TILE_ORDER.map { CategoryCounter(it, 0) },
     val searchResults: List<ItemSummary> = emptyList(),
+    val recent: List<ItemSummary> = emptyList(),
 ) {
     val isSearching: Boolean get() = searchQuery.isNotBlank()
 }
 
+private const val RECENT_LIMIT = 3
 private val TILE_ORDER = listOf(ItemType.LOGIN, ItemType.PIN, ItemType.DOCUMENT, ItemType.CARD)
 
 @OptIn(ExperimentalCoroutinesApi::class)
@@ -51,11 +53,17 @@ class HomeViewModel
             }
 
         val uiState: StateFlow<HomeUiState> =
-            combine(searchQuery, itemRepository.observeCountsByType(), searchResults) { query, counts, results ->
+            combine(
+                searchQuery,
+                itemRepository.observeCountsByType(),
+                searchResults,
+                itemRepository.observeSummaries(ItemFilter(type = ItemType.LOGIN, recentOnly = true)),
+            ) { query, counts, results, recent ->
                 HomeUiState(
                     searchQuery = query,
                     counters = TILE_ORDER.map { type -> CategoryCounter(type, counts[type] ?: 0) },
                     searchResults = results,
+                    recent = recent.take(RECENT_LIMIT),
                 )
             }.stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), HomeUiState())
 

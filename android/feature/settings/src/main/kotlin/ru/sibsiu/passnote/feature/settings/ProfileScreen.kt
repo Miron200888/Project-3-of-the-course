@@ -35,6 +35,7 @@ import androidx.hilt.lifecycle.viewmodel.compose.hiltViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import ru.sibsiu.passnote.core.common.settings.ThemeMode
 import ru.sibsiu.passnote.core.common.settings.ThemeSettings
+import ru.sibsiu.passnote.core.ui.theme.LocalDemoMode
 import ru.sibsiu.passnote.core.ui.theme.PassNoteTheme
 
 @Composable
@@ -160,7 +161,7 @@ fun ProfileScreen(
         }
 
         Text(
-            text = stringResource(R.string.profile_placeholder),
+            text = stringResource(if (LocalDemoMode.current) R.string.beta_lock_hint else R.string.profile_placeholder),
             color = MaterialTheme.colorScheme.onSurfaceVariant,
         )
     }

@@ -13,6 +13,7 @@ import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
+import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Modifier
@@ -20,6 +21,7 @@ import androidx.fragment.app.FragmentActivity
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import dagger.hilt.android.AndroidEntryPoint
 import ru.sibsiu.passnote.core.common.settings.ThemeMode
+import ru.sibsiu.passnote.core.ui.theme.LocalDemoMode
 import ru.sibsiu.passnote.core.ui.theme.PassNoteTheme
 import ru.sibsiu.passnote.navigation.PassNoteRoot
 import ru.sibsiu.passnote.security.AutoLockManager
@@ -74,10 +76,12 @@ class MainActivity : FragmentActivity() {
                     modifier = Modifier.fillMaxSize(),
                     color = MaterialTheme.colorScheme.background,
                 ) {
-                    PassNoteRoot(
-                        vaultState = vaultState,
-                        onLockRequested = viewModel::onLockRequested,
-                    )
+                    CompositionLocalProvider(LocalDemoMode provides true) {
+                        PassNoteRoot(
+                            vaultState = vaultState,
+                            onLockRequested = viewModel::onLockRequested,
+                        )
+                    }
                 }
             }
         }

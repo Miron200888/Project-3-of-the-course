@@ -131,7 +131,15 @@ class OnboardingViewModel
             _uiState.update { it.copy(passwordRepeat = passwordRepeat, passwordError = null) }
         }
 
-        fun onCreateVault() {
+        fun createLocalOnly() {
+            if (_uiState.value.isCreating) return
+            _uiState.update { it.copy(mode = VaultMode.LOCAL) }
+            createVault(offerBiometrics = false)
+        }
+
+        fun onCreateVault() = createVault(offerBiometrics = true)
+
+        private fun createVault(offerBiometrics: Boolean) {
             val state = _uiState.value
             if (state.isCreating) return
             val error =
@@ -165,7 +173,7 @@ class OnboardingViewModel
                         password = "",
                         passwordRepeat = "",
                         step = OnboardingStep.BIOMETRIC,
-                        isFinished = !biometricAvailability.isAvailable(),
+                        isFinished = !offerBiometrics || !biometricAvailability.isAvailable(),
                     )
                 }
             }

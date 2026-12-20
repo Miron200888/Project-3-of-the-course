@@ -41,10 +41,10 @@
     <string name="item_edit_field_title">Название</string>
     <string name="item_edit_field_title_hint">Почта Яндекса</string>
     <string name="item_edit_field_title_error">Укажите название</string>
-    <string name="item_edit_field_username">Логин / Username / Email</string>
-    <string name="item_edit_field_username_hint">Тут логин или почта</string>
+    <string name="item_edit_field_username">Логин или почта</string>
+    <string name="item_edit_field_username_hint">student@example.com</string>
     <string name="item_edit_field_password">Пароль</string>
-    <string name="item_edit_field_password_hint">Сам пароль</string>
+    <string name="item_edit_field_password_hint">Введите пароль</string>
     <string name="item_edit_field_comment">Комментарий</string>
     <string name="item_edit_field_comment_hint">Дополнительный комментарий</string>
 

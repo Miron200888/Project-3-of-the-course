@@ -61,6 +61,7 @@ import androidx.compose.ui.unit.dp
 import androidx.hilt.lifecycle.viewmodel.compose.hiltViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import ru.sibsiu.passnote.core.model.ItemType
+import ru.sibsiu.passnote.core.ui.theme.LocalDemoMode
 import ru.sibsiu.passnote.core.ui.theme.PassNoteTheme
 import ru.sibsiu.passnote.feature.vault.R
 import ru.sibsiu.passnote.feature.vault.titleRes
@@ -141,7 +142,9 @@ fun ItemEditScreen(
                     .imePadding()
                     .verticalScroll(rememberScrollState()),
         ) {
-            ItemEditTabs(selectedTab = uiState.selectedTab, onTabSelected = onTabSelected)
+            if (!LocalDemoMode.current) {
+                ItemEditTabs(selectedTab = uiState.selectedTab, onTabSelected = onTabSelected)
+            }
 
             OutlinedCard(
                 modifier =
