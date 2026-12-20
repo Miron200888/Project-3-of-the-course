@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="vault_search_placeholder">Поиск по названиям</string>
+    <string name="vault_empty">Здесь пока нет записей. Нажмите «плюс», чтобы добавить первую</string>
+    <string name="vault_nothing_found">Ничего не найдено</string>
+    <string name="vault_add_item">Добавить запись</string>
+    <string name="vault_favorite_add">Добавить в избранное</string>
+    <string name="vault_favorite_remove">Убрать из избранного</string>
+    <string name="vault_section_all">Все</string>
+    <string name="vault_section_favorites">Избранное</string>
+    <string name="vault_section_recent">Недавние</string>
+    <string name="vault_category_logins">Пароли</string>
+    <string name="vault_category_pins">Ключи</string>
+    <string name="vault_category_documents">Записи</string>
+    <string name="vault_category_other">Прочее</string>
+
+    <string name="item_type_login">Логин и пароль</string>
+    <string name="item_type_pin">PIN-код или ключ</string>
+    <string name="item_type_document">Документ или заметка</string>
+    <string name="item_type_card">Банковская карта</string>
+
+    <string name="item_view_edit">Изменить</string>
+    <string name="item_view_delete">Удалить</string>
+    <string name="item_view_cancel">Отмена</string>
+    <string name="item_view_delete_title">Удалить запись?</string>
+    <string name="item_view_delete_text">Запись будет удалена без возможности восстановления.</string>
+    <string name="item_view_copy">Скопировать: %1$s</string>
+    <string name="item_view_show">Показать: %1$s</string>
+    <string name="item_view_hide">Скрыть: %1$s</string>
+    <string name="item_view_copied">Скопировано. Буфер обмена очистится через 30 секунд</string>
+
+    <string name="item_edit_title_new">Создание записи</string>
+    <string name="item_edit_title_edit">Редактирование</string>
+    <string name="item_edit_back">Назад</string>
+    <string name="item_edit_save">Сохранить</string>
+    <string name="item_edit_tab_main">Основное</string>
+    <string name="item_edit_tab_extra">Дополнительно</string>
+    <string name="item_edit_secret_show">Показать значение</string>
+    <string name="item_edit_secret_hide">Скрыть значение</string>
+
+    <string name="item_edit_field_title">Название</string>
+    <string name="item_edit_field_title_hint">Почта Яндекса</string>
+    <string name="item_edit_field_title_error">Укажите название</string>
+    <string name="item_edit_field_username">Логин / Username / Email</string>
+    <string name="item_edit_field_username_hint">Тут логин или почта</string>
+    <string name="item_edit_field_password">Пароль</string>
+    <string name="item_edit_field_password_hint">Сам пароль</string>
+    <string name="item_edit_field_comment">Комментарий</string>
+    <string name="item_edit_field_comment_hint">Дополнительный комментарий</string>
+
+    <string name="item_edit_field_card_number">Номер карты</string>
+    <string name="item_edit_field_card_number_hint">0000 0000 0000 0000</string>
+    <string name="item_edit_field_card_expiry">Срок действия</string>
+    <string name="item_edit_field_card_expiry_hint">ММ/ГГ</string>
+    <string name="item_edit_field_card_cvv">CVV-код</string>
+    <string name="item_edit_field_card_cvv_hint">Три цифры на обороте</string>
+    <string name="item_edit_field_card_holder">Держатель</string>
+    <string name="item_edit_field_card_holder_hint">Имя и фамилия как на карте</string>
+    <string name="item_edit_field_pin_code">Код</string>
+    <string name="item_edit_field_pin_code_hint">PIN-код, ключ или код</string>
+    <string name="item_edit_field_document_content">Содержание</string>
+    <string name="item_edit_field_document_content_hint">Номер документа или текст заметки</string>
+
+    <string name="item_edit_field_type">Тип записи</string>
+    <string name="item_edit_field_url">Сайт или приложение</string>
+    <string name="item_edit_field_url_hint">yandex.ru</string>
+    <string name="item_edit_field_category">Категория</string>
+    <string name="item_edit_field_category_hint">Например, «Учёба»</string>
+    <string name="item_edit_field_tags">Теги</string>
+    <string name="item_edit_field_tags_hint">Через запятую: почта, работа</string>
+    <string name="item_edit_field_favorite">Избранное</string>
+    <string name="item_edit_custom_fields">Свои поля</string>
+    <string name="item_edit_custom_field_add">Добавить поле</string>
+    <string name="item_edit_custom_field_name">Название поля</string>
+    <string name="item_edit_custom_field_value">Значение</string>
+    <string name="item_edit_custom_field_hidden">Скрывать значение</string>
+    <string name="item_edit_custom_field_remove">Удалить поле</string>
+</resources>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_search_placeholder">Поиск по названиям</string>
+    <string name="home_search_nothing_found">Ничего не найдено</string>
+    <string name="home_favorite_add">Добавить в избранное</string>
+    <string name="home_favorite_remove">Убрать из избранного</string>
+    <string name="home_quick_actions">Быстрые действия</string>
+    <string name="home_action_vault_title">Меню паролей</string>
+    <string name="home_action_vault_subtitle">Просмотр и управление</string>
+    <string name="home_action_add_title">Добавить запись</string>
+    <string name="home_action_add_subtitle">Сохранить новый пароль</string>
+    <string name="home_action_generator_title">Генератор паролей</string>
+    <string name="home_action_generator_subtitle">Создание надёжных паролей</string>
+
+    <plurals name="home_tile_logins">
+        <item quantity="one">Пароль</item>
+        <item quantity="few">Пароля</item>
+        <item quantity="many">Паролей</item>
+        <item quantity="other">Пароля</item>
+    </plurals>
+    <plurals name="home_tile_pins">
+        <item quantity="one">Ключ</item>
+        <item quantity="few">Ключа</item>
+        <item quantity="many">Ключей</item>
+        <item quantity="other">Ключа</item>
+    </plurals>
+    <plurals name="home_tile_documents">
+        <item quantity="one">Запись</item>
+        <item quantity="few">Записи</item>
+        <item quantity="many">Записей</item>
+        <item quantity="other">Записи</item>
+    </plurals>
+    <plurals name="home_tile_other">
+        <item quantity="one">Прочее</item>
+        <item quantity="few">Прочее</item>
+        <item quantity="many">Прочее</item>
+        <item quantity="other">Прочее</item>
+    </plurals>
+</resources>

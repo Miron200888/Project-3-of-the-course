@@ -1,0 +1,5 @@
+-keep class com.sun.jna.** { *; }
+-keep class * implements com.sun.jna.** { *; }
+-keep class com.goterl.lazysodium.** { *; }
+-keep class net.zetetic.database.** { *; }
+-dontwarn java.awt.**

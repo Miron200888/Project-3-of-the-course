@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="auth_back">Назад</string>
+    <string name="auth_continue">Продолжить</string>
+    <string name="auth_master_password">Мастер-пароль</string>
+    <string name="auth_master_password_repeat">Повторите мастер-пароль</string>
+    <string name="auth_password_show">Показать пароль</string>
+    <string name="auth_password_hide">Скрыть пароль</string>
+    <string name="auth_password_too_weak">Пароль слишком простой. Нужно не меньше 8 символов и не из популярных</string>
+    <string name="auth_password_mismatch">Пароли не совпадают</string>
+    <string name="auth_strength_label">Надёжность: %1$s</string>
+    <string name="auth_strength_very_weak">очень слабый</string>
+    <string name="auth_strength_weak">слабый</string>
+    <string name="auth_strength_fair">средний</string>
+    <string name="auth_strength_good">хороший</string>
+    <string name="auth_strength_strong">отличный</string>
+    <string name="auth_biometric_enroll_title">Включить вход по биометрии</string>
+    <string name="auth_biometric_unlock_title">Вход в PassNote</string>
+    <string name="auth_biometric_cancel">Отмена</string>
+    <string name="auth_biometric_use_password">Ввести пароль</string>
+
+    <string name="onboarding_welcome_title">Добро пожаловать в PassNote</string>
+    <string name="onboarding_welcome_text">Все записи хранятся на телефоне в зашифрованном виде. Выберите, как пользоваться приложением. Позже это можно изменить.</string>
+    <string name="onboarding_mode_local_title">Без аккаунта</string>
+    <string name="onboarding_mode_local_text">Как защищённые заметки: только на этом телефоне, без сид-фразы и без синхронизации.</string>
+    <string name="onboarding_mode_local_button">Пользоваться без аккаунта</string>
+    <string name="onboarding_mode_account_title">С аккаунтом</string>
+    <string name="onboarding_mode_account_text">Приложение создаст сид-фразу из 12 слов. С ней можно восстановить доступ и перенести записи на другое устройство.</string>
+    <string name="onboarding_mode_account_button">Создать аккаунт</string>
+
+    <string name="onboarding_local_title">Режим без аккаунта</string>
+    <string name="onboarding_local_text">Записи будут защищены только мастер-паролем, который вы сейчас придумаете.</string>
+    <string name="onboarding_local_warning">Если вы забудете мастер-пароль, восстановить записи будет невозможно. Никто, включая разработчиков, не сможет их расшифровать.</string>
+    <string name="onboarding_local_continue">Понятно, продолжить</string>
+
+    <string name="onboarding_seed_title">Ваша сид-фраза</string>
+    <string name="onboarding_seed_text">Запишите эти 12 слов на бумаге по порядку и храните в надёжном месте. Это единственный ключ к вашему аккаунту.</string>
+    <string name="onboarding_seed_warning">Не делайте снимок экрана и не отправляйте фразу в мессенджерах. Тот, кто узнает фразу, получит доступ ко всем записям.</string>
+    <string name="onboarding_seed_written_down">Я записал сид-фразу</string>
+
+    <string name="onboarding_confirm_title">Проверим запись</string>
+    <string name="onboarding_confirm_text">Введите слова из сид-фразы с указанными номерами.</string>
+    <string name="onboarding_confirm_word">Слово № %1$d</string>
+    <string name="onboarding_confirm_error">Слова не совпадают с сид-фразой. Проверьте запись</string>
+
+    <string name="onboarding_password_title">Придумайте мастер-пароль</string>
+    <string name="onboarding_password_text_local">Этим паролем вы будете открывать приложение. Он нигде не хранится, и восстановить его нельзя.</string>
+    <string name="onboarding_password_text_account">Этим паролем вы будете открывать приложение на этом телефоне. Если забудете его, доступ можно вернуть по сид-фразе.</string>
+    <string name="onboarding_password_create">Создать хранилище</string>
+
+    <string name="onboarding_biometric_title">Вход по биометрии</string>
+    <string name="onboarding_biometric_text">Можно открывать приложение отпечатком пальца или лицом вместо мастер-пароля. Мастер-пароль всё равно нужно помнить.</string>
+    <string name="onboarding_biometric_enable">Включить</string>
+    <string name="onboarding_biometric_skip">Не сейчас</string>
+
+    <string name="unlock_title">PassNote заблокирован</string>
+    <string name="unlock_text">Введите мастер-пароль, чтобы открыть хранилище.</string>
+    <string name="unlock_button">Разблокировать</string>
+    <string name="unlock_biometric_button">Войти по биометрии</string>
+    <string name="unlock_wrong_password">Неверный мастер-пароль</string>
+    <string name="unlock_forgot_password">Забыли мастер-пароль?</string>
+    <string name="unlock_no_recovery">Хранилище создано без аккаунта: забытый мастер-пароль восстановить нельзя.</string>
+    <plurals name="unlock_throttled">
+        <item quantity="one">Слишком много попыток. Повторите через %1$d секунду</item>
+        <item quantity="few">Слишком много попыток. Повторите через %1$d секунды</item>
+        <item quantity="many">Слишком много попыток. Повторите через %1$d секунд</item>
+        <item quantity="other">Слишком много попыток. Повторите через %1$d секунды</item>
+    </plurals>
+
+    <string name="recovery_title">Восстановление по сид-фразе</string>
+    <string name="recovery_text">Введите 12 слов сид-фразы через пробел. Можно вставить всю фразу сразу.</string>
+    <string name="recovery_words_label">Сид-фраза: %1$d из %2$d слов</string>
+    <string name="recovery_error_invalid">Фраза введена с ошибкой: проверьте слова и их порядок</string>
+    <string name="recovery_error_not_this_vault">Эта сид-фраза не подходит к хранилищу на этом телефоне</string>
+    <string name="recovery_password_title">Новый мастер-пароль</string>
+    <string name="recovery_password_text">Сид-фраза принята. Придумайте новый мастер-пароль. Вход по биометрии нужно будет включить заново.</string>
+    <string name="recovery_password_save">Сохранить и открыть</string>
+</resources>

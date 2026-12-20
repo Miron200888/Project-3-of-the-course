@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="profile_title">Профиль</string>
+    <string name="profile_appearance">Оформление</string>
+    <string name="profile_theme_system">Как в системе</string>
+    <string name="profile_theme_light">Светлая тема</string>
+    <string name="profile_theme_dark">Тёмная тема</string>
+    <string name="profile_dynamic_color">Динамические цвета</string>
+    <string name="profile_dynamic_color_hint">Цвета приложения подстраиваются под обои</string>
+    <string name="profile_dynamic_color_unavailable">Доступно с Android 12</string>
+    <string name="profile_lock">Заблокировать хранилище</string>
+    <string name="profile_placeholder">Аккаунт, синхронизация и остальные настройки появятся на этапе 6</string>
+</resources>
